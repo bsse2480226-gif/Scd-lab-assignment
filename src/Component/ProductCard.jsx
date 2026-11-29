@@ -6,12 +6,12 @@ const ProductCard = ({ product }) => {
       <div className="card h-100 shadow-sm">
         <img
           src={product.thumbnail}
-          className="card-img-top p-3"
+          className="card-img-top bg-success p-3"
           alt={product.title}
           style={{ height: '200px', objectFit: 'contain' }}
         />
-        <div className="card-body d-flex flex-column">
-          <span className="badge bg-secondary align-self-start mb-2 text-capitalize">
+        <div className="card-body d-flex  flex-column">
+          <span className="badge bg-success align-self-start mb-2 text-capitalize ">
             {product.category}
           </span>
           <h5 className="card-title text-truncate" title={product.title}>
